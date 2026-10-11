@@ -1,7 +1,7 @@
 # Castra wiki
 
 Castra is a self-hosted backend on Cloudflare Workers + D1: policies compiled to SQL, Better Auth, auto REST and a
-read-only MCP server for AI agents. The project is at [v0.1.0](https://github.com/ozerozdas/castra/releases/tag/v0.1.0).
+read-only MCP server for AI agents. The project is at [v0.1.1](https://github.com/ozerozdas/castra/releases/tag/v0.1.1).
 
 This wiki holds practical, hands-on notes. The reference documentation lives in the repository, so it is versioned
 with the code.

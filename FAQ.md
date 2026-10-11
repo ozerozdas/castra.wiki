@@ -14,11 +14,12 @@ A table that is missing from the config has no routes at all, and neither does a
 a policy therefore hides data instead of leaking it.
 
 **Can AI agents change my data through MCP?**
-Not in v0.1; the tools are read-only. Remote `/mcp` needs a scoped token, and every call is written to an audit log.
+Not in v0.1; the tools are read-only. Remote `/mcp` needs a scoped token, and every call is written to an audit log
+(trim it with `castra mcp audit prune --older-than <days>`).
 Write tools are planned for v0.2 and will use the same write checks as REST.
 
 **Is it production-ready?**
-v0.1.0 is early. It is deployed and tested, but read [Status and limits](https://github.com/ozerozdas/castra/blob/master/docs/limits.md) first. Pay particular
+v0.1.1 is early. It is deployed and tested, but read [Status and limits](https://github.com/ozerozdas/castra/blob/master/docs/limits.md) first. Pay particular
 attention to D1's single-writer model, the lack of rate limiting (put a Cloudflare rule in front) and the open issues
 in the [security model](https://github.com/ozerozdas/castra/blob/master/docs/SECURITY.md).
 

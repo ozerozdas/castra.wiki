@@ -5,7 +5,7 @@ The authoritative version is [ARCHITECTURE.md §8](https://github.com/ozerozdas/
 
 ## v0.1.x: hardening (next)
 
-- Retention and a prune command for the MCP audit log
+- ~~Retention and a prune command for the MCP audit log~~ shipped in 0.1.1: `castra mcp audit prune --older-than <days>`
 - Rate limiting guidance (and a ready-made Cloudflare rule) for `/mcp`
 - Problem+json for Better Auth's own `/api/auth/*` errors
 - A signal when a one-to-many include is truncated
