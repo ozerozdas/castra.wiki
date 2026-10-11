@@ -2,6 +2,8 @@
 
 The authoritative version is [ARCHITECTURE.md §8](https://github.com/ozerozdas/castra/blob/master/docs/ARCHITECTURE.md). Ideas and votes are welcome in
 [Discussions → Ideas](https://github.com/ozerozdas/castra/discussions/categories/ideas).
+Planned work is tracked as issues under the [v0.1.2](https://github.com/ozerozdas/castra/milestone/1) and
+[v0.2](https://github.com/ozerozdas/castra/milestone/2) milestones.
 
 ## v0.1.x: hardening (next)
 
